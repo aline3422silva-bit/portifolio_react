@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import Logo from "./assets/Notes_230905_203554_page-0001.jpg";
+import Logo from "./assets/WhatsApp Image 2026-04-16 at 19.34.50.jpg";
 import "./App.css";
 
 export default function Portfolio() {
