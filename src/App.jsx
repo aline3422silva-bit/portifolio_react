@@ -72,7 +72,7 @@ export default function Portfolio() {
       </section>
 
       <footer id="contato">
-        <p>© 2026 - Adriano Pereira</p>
+        <p>© 2026 - Aline da Silva Marques</p>
       </footer>
     </div>
   );
