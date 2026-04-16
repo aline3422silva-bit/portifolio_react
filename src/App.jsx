@@ -8,20 +8,25 @@ export default function Portfolio() {
   useEffect(() => {
     const lista = [
       {
-    nome: "Katu Variedades",
-    descricao: "E-commerce para venda de produtos diversos, com foco em usabilidade e design moderno.",
-    link: "#"
-  },
-  {
-    nome: "Sistema de Registro Clínico",
-    descricao: "Sistema web para registro rápido e organizado de informações clínicas.",
-    link: "#"
-  },
-  {
-    nome: "Sistema de Vigilância de Sanitárias",
-    descricao: "Aplicação para monitoramento e controle de condições sanitárias em ambientes hospitalares.",
-    link: "#"
-  },
+        nome: "Plataforma de Acompanhamento Escolar",
+        descricao: "Sistema para monitorar o desempenho dos alunos, com relatórios individuais, registro de atividades e evolução pedagógica.",
+        link: "#"
+      },
+      {
+        nome: "Agenda Digital do Educador",
+        descricao: "Aplicação para organização de tarefas pedagógicas, planejamento de aulas e acompanhamento de compromissos escolares.",
+        link: "#"
+      },
+      {
+        nome: "Sistema de Intervenção Pedagógica",
+        descricao: "Ferramenta para registrar dificuldades de aprendizagem e aplicar planos de intervenção personalizados para cada aluno.",
+        link: "#"
+      },
+      {
+        nome: "Portal de Comunicação Escola-Família",
+        descricao: "Plataforma que facilita a comunicação entre professores, equipe pedagógica e responsáveis, com envio de avisos e relatórios.",
+        link: "#"
+      }
     ];
 
     setProjetos(lista);
@@ -31,7 +36,7 @@ export default function Portfolio() {
     <div>
       <header>
         <nav className="container">
-          <h1>Adriano Pereira</h1>
+          <h1>Aline da Silva Marques</h1>
           <ul>
             <li><a href="#sobre">Sobre</a></li>
             <li><a href="#projetos">Projetos</a></li>
@@ -42,14 +47,14 @@ export default function Portfolio() {
 
       <section className="hero container">
         <img src={Logo} alt="Foto" className="foto" />
-        <h2>Desevolvedor</h2>
+        <h2>Desenvolvedora</h2>
         <p>Unindo cuidado com tecnologia para transformar a saúde.</p>
       </section>
 
       <section id="sobre" className="container">
         <h2>Sobre Mim</h2>
         <p>
-          Sou desenvolvedor , criando soluções digitais para melhorar processos hospitalares.
+          Sou desenvolvedora , criando soluções digitais para melhorar processos hospitalares.
         </p>
       </section>
 
